@@ -1,0 +1,4 @@
+dependencies:
+  idf: ">=6.1"
+  joltwallet/littlefs: "^1.23"
+  espressif/led_strip: "^3.1"
